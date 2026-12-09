@@ -1,4 +1,4 @@
-# java-practic
+# java-practice
 
 My name is Sureka. I am a second-year B.Tech IT student.
 I practise Java every day to become a software engineer.
